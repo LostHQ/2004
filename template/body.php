@@ -8,7 +8,7 @@
                 .edition-menu summary:focus-visible .year { outline: 2px solid #ffe139; }
                 .edition-menu .year { display: block; white-space: nowrap; line-height: 1; background: #a70700 url('/img/title/tiledshinystonered.jpg'); border-style: outset; border-color: #570700; color: white; font-weight: bold; font-family: Arial, Helvetica, sans-serif; text-shadow: 1px 1px 0 #000; }
                 .edition-menu summary:hover .year, .edition-menu[open] .year { background-image: url('/img/title/tiledssredbright.jpg'); border-color: #a70700; }
-                .edition-menu ul { position: absolute; right: 0; top: 100%; min-width: 120px; box-sizing: border-box; margin: 2px 0 0; padding: 0; list-style: none; background: black url('/img/tileddarkstoneback.gif'); border: 2px solid #484848; }
+                .edition-menu ul { position: absolute; right: 0; top: 100%; min-width: 120px; box-sizing: border-box; margin: 2px 0 0; padding: 0; list-style: none; background: black url('/img/title/tileddarkstoneback.gif'); border: 2px solid #484848; }
                 .edition-menu li { display: block; margin: 0; padding: 0; }
                 .edition-menu li + li { border-top: 2px solid #484848; }
                 .edition-menu li a, .edition-menu li span { display: flex; align-items: center; justify-content: center; height: 24px; line-height: 1; padding: 0 12px; color: white; text-align: center; text-decoration: none; font: bold 13px Arial, Helvetica, sans-serif; white-space: nowrap; cursor: pointer; }
