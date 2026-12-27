@@ -12,7 +12,6 @@ $stopload = false;
 /* Site Options */
 $siteOptStyle = $_COOKIE['style'] ?? 'default';
 $siteOptRegion = $_COOKIE['usuk'] ?? 'US';
-$siteOptGameVer = $_COOKIE['gamever'] ?? '2004';
 
 /* Only enable Debug mode locally for PHP Error output */
 $debugMode = false;

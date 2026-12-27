@@ -10,11 +10,9 @@ window.addEventListener("DOMContentLoaded", () => {
 
     const styleSelect = document.getElementById("style-select");
     const usukSelect = document.getElementById("usuk-select");
-    const gameVerSelect = document.getElementById("gamever-select");
 
     styleSelect.value = currentStyle;
     usukSelect.value = currentUsuk;
-    gameVerSelect.value = currentGameVer;
 
     styleSelect.addEventListener("change", function () {
         setCookie("style", this.value);
@@ -23,11 +21,6 @@ window.addEventListener("DOMContentLoaded", () => {
 
     usukSelect.addEventListener("change", function () {
         setCookie("usuk", this.value);
-        location.reload();
-    });
-
-    gameVerSelect.addEventListener("change", function () {
-        setCookie("gamever", this.value);
         location.reload();
     });
 
